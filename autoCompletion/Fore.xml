@@ -1,0 +1,87 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<NotepadPlus>
+  <!-- 'Fore' autoCompletion: 66 reserved words + 12 built-in types of the Fore
+       language (Prognoz Platform / Foresight Analytics Platform), derived from
+       the ForeLexer Notepad++ plugin by Artyom Nikiforov (rhyots), MIT. -->
+  <AutoComplete language="Fore">
+    <Environment ignoreCase="yes" startFunc="(" stopFunc=")" paramSeparator="," terminal=";" additionalWordChar=""/>
+    <KeyWord name="And" func="no"/>
+    <KeyWord name="Array" func="no"/>
+    <KeyWord name="As" func="no"/>
+    <KeyWord name="Begin" func="no"/>
+    <KeyWord name="Boolean" func="no"/>
+    <KeyWord name="Break" func="no"/>
+    <KeyWord name="Case" func="no"/>
+    <KeyWord name="Char" func="no"/>
+    <KeyWord name="Class" func="no"/>
+    <KeyWord name="ComImport" func="no"/>
+    <KeyWord name="Const" func="no"/>
+    <KeyWord name="Constructor" func="no"/>
+    <KeyWord name="Continue" func="no"/>
+    <KeyWord name="Currency" func="no"/>
+    <KeyWord name="DateTime" func="no"/>
+    <KeyWord name="Decimal" func="no"/>
+    <KeyWord name="Default" func="no"/>
+    <KeyWord name="Delegate" func="no"/>
+    <KeyWord name="Dispose" func="no"/>
+    <KeyWord name="Div" func="no"/>
+    <KeyWord name="Do" func="no"/>
+    <KeyWord name="Double" func="no"/>
+    <KeyWord name="Each" func="no"/>
+    <KeyWord name="Else" func="no"/>
+    <KeyWord name="ElseIf" func="no"/>
+    <KeyWord name="End" func="no"/>
+    <KeyWord name="Enum" func="no"/>
+    <KeyWord name="Event" func="no"/>
+    <KeyWord name="Except" func="no"/>
+    <KeyWord name="False" func="no"/>
+    <KeyWord name="Final" func="no"/>
+    <KeyWord name="Finally" func="no"/>
+    <KeyWord name="For" func="no"/>
+    <KeyWord name="Friend" func="no"/>
+    <KeyWord name="From" func="no"/>
+    <KeyWord name="Function" func="no"/>
+    <KeyWord name="Get" func="no"/>
+    <KeyWord name="If" func="no"/>
+    <KeyWord name="Imports" func="no"/>
+    <KeyWord name="In" func="no"/>
+    <KeyWord name="Inherited" func="no"/>
+    <KeyWord name="Integer" func="no"/>
+    <KeyWord name="Interface" func="no"/>
+    <KeyWord name="Is" func="no"/>
+    <KeyWord name="Mod" func="no"/>
+    <KeyWord name="Namespace" func="no"/>
+    <KeyWord name="New" func="no"/>
+    <KeyWord name="Not" func="no"/>
+    <KeyWord name="Null" func="no"/>
+    <KeyWord name="Object" func="no"/>
+    <KeyWord name="Of" func="no"/>
+    <KeyWord name="On" func="no"/>
+    <KeyWord name="Or" func="no"/>
+    <KeyWord name="ParamArray" func="no"/>
+    <KeyWord name="Private" func="no"/>
+    <KeyWord name="Property" func="no"/>
+    <KeyWord name="Protected" func="no"/>
+    <KeyWord name="Public" func="no"/>
+    <KeyWord name="Raise" func="no"/>
+    <KeyWord name="Repeat" func="no"/>
+    <KeyWord name="Return" func="no"/>
+    <KeyWord name="Select" func="no"/>
+    <KeyWord name="Set" func="no"/>
+    <KeyWord name="Shared" func="no"/>
+    <KeyWord name="Step" func="no"/>
+    <KeyWord name="String" func="no"/>
+    <KeyWord name="Sub" func="no"/>
+    <KeyWord name="Then" func="no"/>
+    <KeyWord name="TimeSpan" func="no"/>
+    <KeyWord name="To" func="no"/>
+    <KeyWord name="True" func="no"/>
+    <KeyWord name="Try" func="no"/>
+    <KeyWord name="Until" func="no"/>
+    <KeyWord name="Var" func="no"/>
+    <KeyWord name="Variant" func="no"/>
+    <KeyWord name="While" func="no"/>
+    <KeyWord name="With" func="no"/>
+    <KeyWord name="Xor" func="no"/>
+  </AutoComplete>
+</NotepadPlus>

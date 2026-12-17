@@ -1244,6 +1244,26 @@
       "autoCompletionAuthor": "generate_ac.py"
     },
     {
+      "id-name": "Fore_byNextpad",
+      "display-name": "Fore (Foresight/Prognoz Platform)",
+      "version": "Wed, 17 Dec 2026 12:00:00 GMT",
+      "sample": "Fore_byNextpad.fore",
+      "repository": "",
+      "description": "Fore language of Prognoz Platform / Foresight Analytics Platform: highlighting + folding, light palette. Install together with the Dark variant on Nextpad++ to follow the system appearance.",
+      "author": "Nextpad++ project; keyword lists, palettes and folding design derived from the ForeLexer Notepad++ plugin by Artyom Nikiforov (rhyots), MIT <https://github.com/rhyots/notepad-plus-plus-syntax-plugin-foresight-platform-fore>",
+      "autoCompletion": "Fore"
+    },
+    {
+      "id-name": "Fore_Dark_byNextpad",
+      "display-name": "Fore (Foresight/Prognoz Platform) \u2014 Dark",
+      "version": "Wed, 17 Dec 2026 12:00:00 GMT",
+      "sample": "Fore_byNextpad.fore",
+      "repository": "",
+      "description": "Dark-palette twin of the Fore UDL (darkModeTheme variant; on Nextpad++ the editor picks it automatically in dark mode).",
+      "author": "Nextpad++ project; keyword lists, palettes and folding design derived from the ForeLexer Notepad++ plugin by Artyom Nikiforov (rhyots), MIT <https://github.com/rhyots/notepad-plus-plus-syntax-plugin-foresight-platform-fore>",
+      "autoCompletion": "Fore"
+    },
+    {
       "id-name": "FormCalc_byJeremyEvanchesky",
       "display-name": "FormCalc",
       "version": "Sun, 30 Dec 2012 15:41:36 GMT",

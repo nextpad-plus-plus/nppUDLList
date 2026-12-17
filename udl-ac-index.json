@@ -1,8 +1,8 @@
 {
  "name": "nextpad-udl-ac-index",
  "version": 1,
- "generated": "2026-06-09T19:52:30Z",
- "count": 1369,
+ "generated": "2026-12-17T17:41:12Z",
+ "count": 1371,
  "languages": [
   {
    "id": "sublime_LilyPond_common_note_drum_mode_elements",
@@ -7694,6 +7694,56 @@
     }
    ],
    "sample": "UDL-samples/Fobagraph_Script_by_HelloWorldFR.bia",
+   "functionList": null
+  },
+  {
+   "id": "Fore_byNextpad",
+   "language": "Fore",
+   "displayName": "Fore (Foresight/Prognoz Platform)",
+   "source": "notepad++",
+   "author": "Nextpad++ project; keyword lists, palettes and folding design derived from the ForeLexer Notepad++ plugin by Artyom Nikiforov (rhyots), MIT <https://github.com/rhyots/notepad-plus-plus-syntax-plugin-foresight-platform-fore>",
+   "description": "Fore language of Prognoz Platform / Foresight Analytics Platform: highlighting + folding, light palette. Install together with the Dark variant on Nextpad++ to follow the system appearance.",
+   "version": "Wed, 17 Dec 2026 12:00:00 GMT",
+   "udl": {
+    "file": "UDLs/Fore_byNextpad.xml",
+    "sha256": "e51640bf3676ea61be7c5498855ac9f264e471284dc54e954c5cf2aad2d18bff",
+    "bytes": 6974
+   },
+   "autoComplete": [
+    {
+     "file": "autoCompletion/Fore.xml",
+     "sha256": "1ae1b1f6cae0a821d8850bef64cca548ccc6904eb457a23bdd629b353671e803",
+     "bytes": 3454,
+     "entries": 78,
+     "source": "notepad++"
+    }
+   ],
+   "sample": "UDL-samples/Fore_byNextpad.fore",
+   "functionList": null
+  },
+  {
+   "id": "Fore_Dark_byNextpad",
+   "language": "Fore (Dark)",
+   "displayName": "Fore (Foresight/Prognoz Platform) — Dark",
+   "source": "notepad++",
+   "author": "Nextpad++ project; keyword lists, palettes and folding design derived from the ForeLexer Notepad++ plugin by Artyom Nikiforov (rhyots), MIT <https://github.com/rhyots/notepad-plus-plus-syntax-plugin-foresight-platform-fore>",
+   "description": "Dark-palette twin of the Fore UDL (darkModeTheme variant; on Nextpad++ the editor picks it automatically in dark mode).",
+   "version": "Wed, 17 Dec 2026 12:00:00 GMT",
+   "udl": {
+    "file": "UDLs/Fore_Dark_byNextpad.xml",
+    "sha256": "cc333441ddfd449eda37e90b360e3a846921422a68c334740d802a5973fda4bb",
+    "bytes": 7000
+   },
+   "autoComplete": [
+    {
+     "file": "autoCompletion/Fore.xml",
+     "sha256": "1ae1b1f6cae0a821d8850bef64cca548ccc6904eb457a23bdd629b353671e803",
+     "bytes": 3454,
+     "entries": 78,
+     "source": "notepad++"
+    }
+   ],
+   "sample": "UDL-samples/Fore_byNextpad.fore",
    "functionList": null
   },
   {

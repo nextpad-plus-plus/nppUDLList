@@ -1,0 +1,62 @@
+// Fore sample for the Nextpad++/Notepad++ UDL (original demo file).
+/// Doc comment: shares the line-comment style in the UDL.
+{ Block comment: Class If End If inside a comment must not fold. }
+Namespace SampleNs
+
+    Enum Mode
+        Off = 0,
+        On = 1
+    End Enum Mode;
+
+    Class Greeter: Object
+    Private
+        _count: Integer;
+
+    Public Constructor Create;
+    Begin
+        _count := 0;
+    End Constructor Create;
+
+    Public Function Describe(name: String): String;
+    Var
+        s: String;
+        ch: Char;
+        ratio: Double;
+        i: Integer;
+        days: Array[0..6] Of Integer;
+    Begin
+        s := "He said ""Hello"" to " + name;
+        ch := 'A';
+        ch := #1040;
+        ratio := 12.5E-2;
+        If _count > 0 Then
+            s := s + "!";
+        ElseIf _count = 0 Then
+            s := s + ".";
+        Else
+            s := s + "?";
+        End If;
+        For i := 0 To 6 Do
+            days[i] := i * 2;
+        End For;
+        While _count < 3 Do
+            _count := _count + 1;
+        End While;
+        Repeat
+            _count := _count - 1;
+        Until _count = 0;
+        Select Case _count
+            Case 0: s := s + " zero";
+            Else s := s + " other";
+        End Select;
+        Try
+            Return s;
+        Except
+            Return "";
+        Finally
+            _count := 0;
+        End Try;
+    End Function Describe;
+    End Class Greeter;
+
+End Namespace SampleNs;
